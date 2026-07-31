@@ -8,5 +8,14 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Checkout source code
+        uses: actions/checkout@v6
+
+      - name: Show current directory
+        run: pwd
+
+      - name: Show repository files
+        run: ls -la
+
       - name: Print message
         run: echo "Hello GitHub Actions"
