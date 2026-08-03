@@ -13,6 +13,7 @@ if (!app.Environment.IsDevelopment())
     app.UseHsts();
 }
 // ทดลองแก้ไขโค้ดจาก feature branch
+// ทดสอบการป้องกัน main ด้วย Ruleset
 app.UseHttpsRedirection();
 app.UseStaticFiles();
 
