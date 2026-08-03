@@ -14,6 +14,7 @@ if (!app.Environment.IsDevelopment())
 }
 // ทดลองแก้ไขโค้ดจาก feature branch
 // ทดสอบการป้องกัน main ด้วย Ruleset
+int ciTest = "ทำให้ Build ไม่ผ่าน";
 app.UseHttpsRedirection();
 app.UseStaticFiles();
 
