@@ -1,0 +1,15 @@
+name: Actions net Core CI
+
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show Hello
+        run: echo "Hello GitHub Actions"
+  
+    
+
+
+
